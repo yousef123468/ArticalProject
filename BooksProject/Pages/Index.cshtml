@@ -1,0 +1,302 @@
+﻿@page
+@model IndexModel
+@{
+	Layout = "_Layout";
+}
+
+<!-- Header -->
+<header class="masthead text-center"
+		style="background-image: url('/img/bg-masthead.jpg'); background-size: cover; background-position: center; height: 100vh;">
+	<div class="container h-100 d-flex align-items-center justify-content-center flex-column">
+		<h1 class="text-white">افضل موقع لقراءة المقالات المختلفه</h1>
+		<p class="text-white-75">اكتشف آلاف المقالات والروايات بسهولة</p>
+		<a class="btn btn-primary" href="#about">ابدأ الآن</a>
+	</div>
+</header>
+
+<!-- About -->
+<section id="about" class="bg-primary text-white text-center p-5">
+	<div class="container">
+		<h2>كل الكتب اللي تحتاجها</h2>
+		<p>نوفر لك أفضل الروايات والكتب في مكان واحد</p>
+	</div>
+</section>
+
+<!-- Services -->
+<section id="services" class="page-section">
+	<div class="container text-center">
+		<h2 class="mt-0">خدماتنا</h2>
+		<hr class="divider" />
+
+		<div class="row">
+			<div class="col-lg-3 col-md-6">
+				<div class="mt-5">
+					<i class="bi-book fs-1 text-primary"></i>
+					<h4>كتب متنوعة</h4>
+					<p class="text-muted">روايات، علم، تطوير</p>
+				</div>
+			</div>
+
+			<div class="col-lg-3 col-md-6">
+				<div class="mt-5">
+					<i class="bi-arrow-repeat fs-1 text-primary"></i>
+					<h4>تحديث مستمر</h4>
+					<p class="text-muted">كتب جديدة يوميًا</p>
+				</div>
+			</div>
+
+			<div class="col-lg-3 col-md-6">
+				<div class="mt-5">
+					<i class="bi-phone fs-1 text-primary"></i>
+					<h4>سهولة الاستخدام</h4>
+					<p class="text-muted">تصفح سريع</p>
+				</div>
+			</div>
+
+			<div class="col-lg-3 col-md-6">
+				<div class="mt-5">
+					<i class="bi-heart fs-1 text-primary"></i>
+					<h4>مجاني</h4>
+					<p class="text-muted">بدون رسوم</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- Filter Section -->
+<div class="container my-4">
+
+	<div class="card shadow-sm border-0 p-3">
+
+		<div class="card shadow-sm border-0 p-3">
+			<form method="get" class="row g-3 align-items-center mb-2">
+
+				<!-- Search -->
+				<div class="col-md-6">
+					<input type="text"
+						   name="search"
+						   class="form-control"
+						   placeholder="ابحث عن مقال..." />
+				</div>
+
+				<input type="hidden" name="LoadeState" value="Search" />
+
+				<!-- Button -->
+				<div class="col-md-3">
+					<button type="submit" class="btn btn-success w-100">
+						بحث
+					</button>
+				</div>
+
+			</form>
+
+			<form method="get" class="row g-3 align-items-center">
+
+				<!-- Category -->
+				<div class="col-md-3">
+					<select name="CategoryName" class="form-select">
+						<option value="">كل التصنيفات</option>
+
+						@foreach (var item in Model._Categories)
+						{
+							<option value="@item.Name">@item.Name</option>
+						}
+					</select>
+				</div>
+
+				<!-- hidden -->
+				<input type="hidden" name="LoadeState" value="GetByCategory" />
+
+				<!-- Button -->
+				<div class="col-md-2">
+					<button type="submit" class="btn btn-primary w-100">
+						فلترة
+					</button>
+				</div>
+
+				<!-- Reset -->
+				<div class="col-md-2">
+					<a href="/Index" class="btn btn-outline-secondary w-100">
+						جميع ألأصناف
+					</a>
+				</div>
+
+			</form>
+		</div>
+
+	</div>
+</div>
+<!-- Articles -->
+<section id="articles">
+	<div class="container">
+
+		<div class="text-center py-5">
+			<h2 class="fw-bold">المقالات</h2>
+			<hr class="w-25 mx-auto">
+		</div>
+		@foreach (var post in Model.Posts)
+		{
+			<div class="col-lg-4 col-md-6">
+				<div class="card shadow border-0 h-100">
+
+					<!-- Image -->
+					<a href="/Post/Details/@post.id">
+						<img src="/Images/@post.PostImgUrl"
+							 class="card-img-top article-img">
+					</a>
+
+					<!-- Body -->
+					<div class="card-body text-center">
+
+						<!-- Category -->
+						<div class="text-muted">
+							@post.category?.Name
+						</div>
+
+						<!-- Title -->
+						<h5 class="mb-3">
+							@post.PostTitle
+						</h5>
+
+						<!-- Button -->
+						<a asp-page="/Arrticals" asp-route-id="@post.id" class="btn btn-primary btn-sm">
+						 قرائه
+						</a>
+
+					</div>
+
+				</div>
+			</div>
+		}
+
+		<div class="row g-4">
+		</div>
+	</div>
+</section>
+<nav class="mt-4">
+	<ul class="pagination justify-content-center">
+
+		<!-- Previous -->
+		@if (Model.CurrentPage > 1)
+		{
+			<li class="page-item">
+				<a class="page-link"
+				   href="?page=@(Model.CurrentPage - 1)&LoadeState=@Request.Query["LoadeState"]&CategoryName=@Request.Query["CategoryName"]&search=@Request.Query["search"]">
+					السابق
+				</a>
+			</li>
+		}
+
+		<!-- Pages -->
+		@for (int i = 1; i <= Model.TotalPages; i++)
+		{
+			<li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+				<a class="page-link"
+				   href="?page=@i&LoadeState=@Request.Query["LoadeState"]&CategoryName=@Request.Query["CategoryName"]&search=@Request.Query["search"]">
+					@i
+				</a>
+			</li>
+		}
+
+		<!-- Next -->
+		@if (Model.CurrentPage < Model.TotalPages)
+		{
+			<li class="page-item">
+				<a class="page-link"
+				   href="?page=@(Model.CurrentPage + 1)&LoadeState=@Request.Query["LoadeState"]&CategoryName=@Request.Query["CategoryName"]&search=@Request.Query["search"]">
+					التالي
+				</a>
+			</li>
+		}
+
+	</ul>
+</nav>
+<!-- Publishers -->
+<section id="publishers" class="page-section bg-light py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">الناشرون</h2>
+            <hr class="w-25 mx-auto">
+            <p class="text-muted">أفضل الناشرين المتاحين لدينا</p>
+        </div>
+
+        <div class="text-center mb-4">
+            <a asp-page="/Authors" class="btn btn-primary">
+                عرض كل الناشرين
+            </a>
+        </div>
+
+        <div class="row g-4 text-center">
+
+            @foreach (var author in Model.authors)
+            {
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card border-0 shadow h-100 p-3">
+
+                        <!-- Image -->
+                        <img src="/Images/@author.ProfileImageUrl"
+                             class="img-fluid mx-auto mb-3 rounded-circle"
+                             style="width:80px; height:80px; object-fit:cover;">
+
+                        <!-- Name -->
+                        <h5>
+                            @author.FullName
+                        </h5>
+
+                        <!-- Username (اختياري) -->
+                        <p class="text-muted">
+                            @author.UserName
+                        </p>
+
+                        <!-- Details Button -->
+                        <a asp-page="/Details"
+                           asp-route-id="@author.id"
+                           class="btn btn-outline-primary btn-sm mt-2">
+                            التفاصيل
+                        </a>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content bg-dark border-0">
+			<div class="modal-body text-center p-0">
+				<img id="modalImage" class="img-fluid">
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+
+<!-- CSS -->
+<style>
+	.article-img {
+		height: 250px;
+		object-fit: cover;
+		cursor: pointer;
+		transition: 0.3s;
+	}
+
+		.article-img:hover {
+			transform: scale(1.05);
+		}
+</style>
+
+<!-- JS -->
+<script>
+	function showImage(src) {
+		document.getElementById("modalImage").src = src;
+	}
+</script>

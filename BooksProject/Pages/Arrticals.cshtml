@@ -1,0 +1,45 @@
+﻿@page "{id:int}"
+@model BooksProject.Pages.ArrticalsModel
+@{
+}
+
+<div class="container py-5">
+
+    <!-- Image -->
+    <div class="text-center mb-4">
+        <img src="/Images/@Model.authorPost.PostImgUrl"
+             class="img-fluid rounded shadow"
+             style="max-height:400px; object-fit:cover;">
+    </div>
+
+    <!-- Title -->
+    <h2 class="fw-bold text-center mb-3">
+        @Model.authorPost.PostTitle
+    </h2>
+
+    <!-- Date -->
+    <div class="text-center text-muted mb-3">
+        📅 @Model.authorPost.AddedDate.ToString("yyyy-MM-dd")
+    </div>
+
+    <!-- Category -->
+    <div class="text-center mb-3">
+        <span class="badge bg-primary">
+            @Model.authorPost.PostCategory
+        </span>
+    </div>
+
+    <!-- Description -->
+    <p class="text-muted fs-5 text-center mx-auto" style="max-width:700px;">
+        @Model.authorPost.PostDescription
+    </p>
+
+    <!-- Back -->
+    <div class="text-center mt-4">
+        <a href="/Index" class="btn btn-secondary">
+            رجوع
+        </a>
+    </div>
+
+</div>
+

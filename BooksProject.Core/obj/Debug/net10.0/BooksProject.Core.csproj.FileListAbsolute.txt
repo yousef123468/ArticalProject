@@ -1,0 +1,11 @@
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\bin\Debug\net10.0\BooksProject.Core.deps.json
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\bin\Debug\net10.0\BooksProject.Core.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\bin\Debug\net10.0\BooksProject.Core.pdb
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.AssemblyInfoInputs.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.AssemblyInfo.cs
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\refint\BooksProject.Core.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\BooksProject.Core.pdb
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Core\obj\Debug\net10.0\ref\BooksProject.Core.dll

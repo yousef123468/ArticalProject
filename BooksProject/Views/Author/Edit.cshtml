@@ -1,0 +1,70 @@
+﻿@using Microsoft.AspNetCore.Authorization
+@model BooksProject.CoreView.AuthorView
+@inject IAuthorizationService authorizationService;
+@{
+    ViewData["Title"] = "تعديل";
+    Layout = "~/Pages/Admin/_LayoutaAdmin.cshtml";
+    var result = authorizationService.AuthorizeAsync(User, "Admin");
+}
+
+<h1 style="font-family:Calibri">تعديل بيانات الناشرون</h1>
+
+<h4 style="font-family:Calibri">الناشرون</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit"method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="id" />
+            <div class="form-group">
+                
+                <input asp-for="UserId" type="hidden" class="form-control" />
+                <span asp-validation-for="UserId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="UserName" class="control-label"></label>
+                <input asp-for="UserName" class="form-control" />
+                <span asp-validation-for="UserName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FullName" class="control-label"></label>
+                <input asp-for="FullName" class="form-control" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="bio" class="control-label"></label>
+                <input asp-for="bio" class="form-control" />
+                <span asp-validation-for="bio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ProfileImageUrl" class="control-label"></label>
+                <input asp-for="ProfileImageUrl" type="file" class="form-control" />
+                <span asp-validation-for="ProfileImageUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FaceBookUrl" class="control-label"></label>
+                <input asp-for="FaceBookUrl" class="form-control" />
+                <span asp-validation-for="FaceBookUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="InstagramUrl" class="control-label"></label>
+                <input asp-for="InstagramUrl" class="form-control" />
+                <span asp-validation-for="InstagramUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@if(result.Result.Succeeded)
+{
+    <div>
+        <a asp-action="Index">Back to List</a>
+    </div>
+}
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

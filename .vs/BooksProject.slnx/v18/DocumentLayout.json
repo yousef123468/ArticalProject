@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.data\\sqlserveref\\authorpostentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|solutionrelative:booksproject.data\\sqlserveref\\authorpostentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.data\\sqlserveref\\authorentity .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|solutionrelative:booksproject.data\\sqlserveref\\authorentity .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.core\\authorpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|solutionrelative:booksproject.core\\authorpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.core\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|solutionrelative:booksproject.core\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.core\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9115F7-BFCB-3EF6-3823-FCFDBBAC1892}|BooksProject.Core\\BooksProject.Core.csproj|solutionrelative:booksproject.core\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.data\\sqlserveref\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|solutionrelative:booksproject.data\\sqlserveref\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.data\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|solutionrelative:booksproject.data\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|solutionrelative:booksproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|solutionrelative:booksproject\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|solutionrelative:booksproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject.data\\idatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7472D038-44B1-C9ED-2368-F2B3628A19AE}|BooksProject.Data\\BooksProject.Data.csproj|solutionrelative:booksproject.data\\idatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|c:\\users\\csharb developer\\source\\repos\\booksproject\\booksproject\\code\\fileshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BE5C91-2D71-2D02-EED0-07D8078AD3D0}|BooksProject\\BooksProject.csproj|solutionrelative:booksproject\\code\\fileshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorEntity .cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\AuthorEntity .cs",
+              "RelativeDocumentMoniker": "BooksProject.Data\\SqlServerEf\\AuthorEntity .cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\AuthorEntity .cs",
+              "RelativeToolTip": "BooksProject.Data\\SqlServerEf\\AuthorEntity .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:36:46.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthorPost.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\AuthorPost.cs",
+              "RelativeDocumentMoniker": "BooksProject.Core\\AuthorPost.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\AuthorPost.cs",
+              "RelativeToolTip": "BooksProject.Core\\AuthorPost.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:36:44.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\Category.cs",
+              "RelativeDocumentMoniker": "BooksProject.Core\\Category.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\Category.cs",
+              "RelativeToolTip": "BooksProject.Core\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:36:42.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\Author.cs",
+              "RelativeDocumentMoniker": "BooksProject.Core\\Author.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Core\\Author.cs",
+              "RelativeToolTip": "BooksProject.Core\\Author.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:36:38.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "BooksProject.Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "BooksProject.Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:31:35.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "BooksProject\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "BooksProject\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:19:45.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\CategoryEntity.cs",
+              "RelativeDocumentMoniker": "BooksProject.Data\\SqlServerEf\\CategoryEntity.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\CategoryEntity.cs",
+              "RelativeToolTip": "BooksProject.Data\\SqlServerEf\\CategoryEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:18:30.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "BooksProject\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Controllers\\PostController.cs",
+              "RelativeToolTip": "BooksProject\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:16:10.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Program.cs",
+              "RelativeDocumentMoniker": "BooksProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Program.cs",
+              "RelativeToolTip": "BooksProject\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T11:19:24.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthorPostEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\AuthorPostEntity.cs",
+              "RelativeDocumentMoniker": "BooksProject.Data\\SqlServerEf\\AuthorPostEntity.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\SqlServerEf\\AuthorPostEntity.cs",
+              "RelativeToolTip": "BooksProject.Data\\SqlServerEf\\AuthorPostEntity.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwEoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T11:17:11.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\IDataHelper.cs",
+              "RelativeDocumentMoniker": "BooksProject.Data\\IDataHelper.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject.Data\\IDataHelper.cs",
+              "RelativeToolTip": "BooksProject.Data\\IDataHelper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T11:17:03.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FilesHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Code\\FilesHelper.cs",
+              "RelativeDocumentMoniker": "BooksProject\\Code\\FilesHelper.cs",
+              "ToolTip": "C:\\Users\\Csharb Developer\\source\\repos\\BooksProject\\BooksProject\\Code\\FilesHelper.cs",
+              "RelativeToolTip": "BooksProject\\Code\\FilesHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T07:12:02.728Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

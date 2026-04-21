@@ -1,0 +1,47 @@
+﻿@model BooksProject.Core.AuthorPost
+
+@{
+    ViewData["Title"] = "Details";
+    Layout = "~/Pages/Admin/_LayoutaAdmin.cshtml";
+}
+
+<div class="container py-5 text-center" style="font-family:Calibri">
+
+    <h2 class="mb-4">تفاصيل البوست</h2>
+
+    <!-- Image -->
+    <div class="mb-4">
+        <img src="@Url.Content("~/Images/" + Model.PostImgUrl)"
+             class="img-fluid rounded shadow"
+             style="max-height:400px; object-fit:cover;">
+    </div>
+
+    <!-- Title (اختياري) -->
+    <h4 class="mb-3">
+        @Model.PostTitle
+    </h4>
+
+    <!-- Description -->
+    <p class="text-muted fs-5 mx-auto" style="max-width:700px;">
+        @Model.PostDescription
+    </p>
+
+    <!-- Extra Info -->
+    <div class="mt-4 text-muted">
+        <p>التصنيف: @Model.PostCategory</p>
+        <p>بواسطة: @Model.FullName</p>
+        <p>تاريخ الإضافة: @Model.AddedDate</p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="mt-4">
+        <a asp-action="Edit" asp-route-id="@Model.id" class="btn btn-primary">
+            تعديل
+        </a>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            رجوع
+        </a>
+    </div>
+
+</div>

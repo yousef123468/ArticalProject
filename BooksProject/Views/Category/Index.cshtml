@@ -1,0 +1,59 @@
+﻿@model IEnumerable<BooksProject.Core.Category>
+
+@{
+    ViewData["Title"] = "قائمة الأصناف";
+    Layout = "~/Pages/Admin/_LayoutaAdmin.cshtml";
+}
+
+<h1>الأصناف</h1>
+
+<p>
+    <a class="btn-primary" asp-action="Create">اضافة صنف جديد</a>
+</p>
+
+<form method="get" asp-action="Search" >
+    <input type="search" name="SearchItem" class="search-field"/>
+    <input type="submit" value="بحث" class="btn-primary" />
+
+</form>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.id)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.id)
+                </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.id">تعديل</a> |
+
+                <a asp-action="Delete" asp-route-id="@item.id">حذف</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+@{
+    if(Model.ToList().Count < 5)
+    {
+        int id = 0;
+        <a asp-action="Index" asp-route-id="@id">الصفحه الأولي</a>
+    }
+    else
+    {
+        <a asp-action="Index" asp-route-id="@Model.ToList().Last().id">التالي</a>
+    }
+}

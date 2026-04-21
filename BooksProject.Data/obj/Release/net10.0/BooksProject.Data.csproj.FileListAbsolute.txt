@@ -1,0 +1,17 @@
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Data.deps.json
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Data.runtimeconfig.json
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Data.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Data.pdb
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Core.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\bin\Release\net10.0\BooksProject.Core.pdb
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.csproj.AssemblyReference.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.AssemblyInfoInputs.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.AssemblyInfo.cs
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.csproj.CoreCompileInputs.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksPro.28880604.Up2Date
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\refint\BooksProject.Data.dll
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.pdb
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\BooksProject.Data.genruntimeconfig.cache
+C:\Users\Csharb Developer\source\repos\BooksProject\BooksProject.Data\obj\Release\net10.0\ref\BooksProject.Data.dll

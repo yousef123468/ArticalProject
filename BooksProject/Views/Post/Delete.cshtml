@@ -1,0 +1,65 @@
+﻿@model BooksProject.CoreView.PostView
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Pages/Admin/_LayoutaAdmin.cshtml";
+}
+
+<h1 style="font-family:Calibri">حذف</h1>
+
+<h3 style="font-family:Calibri">هل انت متأكد من اجارء عملية الحذف</h3>
+<div>
+    <h4>AuthorPost</h4>
+    <hr />
+    <dl class="row">
+  
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PostImgUrl)
+        </dt>
+        <dd class = "col-sm-10">
+            <img src="@Url.Content("~/Images/" + Model.PostImgUrl)" width="50" height="50" />
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PostTitle)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PostTitle)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PostDescription)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PostDescription)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PostCategory)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PostCategory)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.AddedDate)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.AddedDate)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Author)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Author.FullName)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.category)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.category.Name)
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="id" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="Index">الرجوع للصفحه الرئيسيه</a>
+    </form>
+</div>

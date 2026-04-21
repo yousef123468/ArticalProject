@@ -1,0 +1,44 @@
+﻿/* Sidebar يمين */
+.sidebar {
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: auto !important;
+	height: 100%;
+}
+
+/* موبايل */
+#content-wrapper {
+	margin-right: 6.5rem;
+	margin-left: 0 !important;
+}
+
+/* شاشة كبيرة */
+@media (min-width: 768px) {
+	#content-wrapper {
+		margin-right: 14rem;
+	}
+}
+
+/* يمنع إن المحتوى يستخبى */
+body {
+	overflow-x: hidden;
+}
+/* يخلي النص يمين بدل الشمال */
+.sidebar .nav-item .nav-link {
+	text-align: right !important;
+	padding-right: 1rem !important;
+	padding-left: 0 !important;
+}
+
+	/* الأيقونات تبقى شمال النص */
+	.sidebar .nav-item .nav-link i {
+		margin-left: 10px;
+		margin-right: 0 !important;
+	}
+
+	/* النص نفسه */
+	.sidebar .nav-item .nav-link span {
+		display: inline !important;
+		font-size: 0.9rem;
+	}

@@ -1,0 +1,84 @@
+﻿@model IEnumerable<BooksProject.Core.Author>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Pages/Admin/_LayoutaAdmin.cshtml";
+}
+
+<h1 style="font-family : Calibri">بيانات الناشرون</h1>
+<form method="get" asp-action="Search">
+    <input type="search" name="SearchItem" class="search-field" />
+    <input type="submit" value="بحث" class="btn-primary" />
+
+</form>
+
+<table class="table table-striped table-hover" >
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.UserId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.UserName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FullName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.bio)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProfileImageUrl)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FaceBookUrl)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.InstagramUrl)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.UserId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.UserName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FullName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.bio)
+            </td>
+            <td>
+                    <img src="@Url.Content("~/Images/" + item.ProfileImageUrl)" width="50" height="50" />
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FaceBookUrl)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.InstagramUrl)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.id">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@item.id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+@{
+    if (Model.ToList().Count < 5)
+    {
+        int id = 0;
+        <a asp-action="Index" asp-route-id="@id">الصفحه الأولي</a>
+    }
+    else
+    {
+        <a asp-action="Index" asp-route-id="@Model.ToList().Last().id">التالي</a>
+    }
+}

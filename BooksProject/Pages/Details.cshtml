@@ -1,0 +1,23 @@
+﻿@page "{id:int}"
+@model BooksProject.Pages.DetailsModel
+
+<div class="container py-5 text-center">
+
+    <!-- Image -->
+    <div class="mb-4">
+        <img src="/Images/@Model.Author.ProfileImageUrl"
+             class="rounded-circle shadow"
+             style="width:180px; height:180px; object-fit:cover;">
+    </div>
+
+    <!-- Name -->
+    <h2 class="fw-bold">
+        @Model.Author.FullName
+    </h2>
+
+    <!-- Username (اختياري) -->
+    <p class="text-muted">
+        @Model.Author.UserName
+    </p>
+
+</div>

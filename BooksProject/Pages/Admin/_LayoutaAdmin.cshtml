@@ -1,0 +1,137 @@
+﻿@using System.Security.Claims
+@using Microsoft.AspNetCore.Authorization
+@inject IAuthorizationService authorizationService;
+@inject BooksProject.Data.IDataHelper<BooksProject.Core.Author> dataHelper;
+@{
+	var UserId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+	int id = dataHelper.GetAllData().Where(x => x.UserId == UserId).Select(X => X.id).FirstOrDefault();
+	var result = authorizationService.AuthorizeAsync(User, "Admin");
+}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+	<!-- CSS -->
+	<link href="~/dashboard/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+	<link href="~/dashboard/css/sb-admin-2.min.css" rel="stylesheet">
+	<link href="~/dashboard/css/CustomCSs.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+
+	<div id="wrapper" style="display: flex; flex-direction: row-reverse;">
+
+		<!-- Sidebar -->
+		<ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion">
+
+			<!-- Brand -->
+			<a class="sidebar-brand d-flex align-items-center justify-content-center" asp-page="/Admin/Index">
+				<div class="sidebar-brand-icon">
+					<i class="fas fa-book"></i>
+				</div>
+				<div class="sidebar-brand-text mx-3">لوحة التحكم</div>
+			</a>
+
+			<hr class="sidebar-divider">
+
+
+
+
+
+			<!-- حسابي -->
+			<li class="nav-item">
+				<a asp-controller="Author" asp-action="Edit" asp-route-id="@id" class="nav-link">
+					<i class="fas fa-user"></i>
+					<span>حسابي</span>
+				</a>
+			</li>
+			@{
+				if (result.Result.Succeeded)
+				{
+					<!-- الأصناف -->
+					<li class="nav-item">
+						<a class="nav-link" href="/Category/Index">
+							<i class="fas fa-list"></i>
+							<span>الأصناف</span>
+						</a>
+					</li>
+				}
+			}
+
+			<!-- المنشورات -->
+			<li class="nav-item">
+				<a class="nav-link" href="/Post/Index">
+					<i class="fas fa-newspaper"></i>
+					<span>المنشورات</span>
+				</a>
+			</li>
+
+			<li class="nav-item">
+				<a class="nav-link" asp-page="/IndexAdmin">
+					<i class="fas fa-home"></i>
+					<span>لوحة التحكم الرئيسيه</span>
+				</a>
+			</li>
+
+			<li class="nav-item">
+				<a class="nav-link" href="/Index">
+					<i class="fas fa-home"></i>
+					<span>الصفحه الرئيسيه</span>
+				</a>
+			</li>
+
+
+
+
+			@{
+				if(result.Result.Succeeded)
+				{
+					<li class="nav-item">
+						<a class="nav-link" href="/Author/Index">
+							<i class="fas fa-home"></i>
+							<span>المستخدمين</span>
+						</a>
+					</li>
+				}
+			}
+		
+
+
+
+
+
+		</ul>
+
+		<!-- Content -->
+		<div id="content-wrapper" class="d-flex flex-column">
+			<div id="content">
+
+				<!-- Topbar -->
+				<nav class="navbar navbar-light bg-white shadow mb-4 px-3">
+					<span>مرحبًا 👋 @User.Identity.Name</span>
+				</nav>
+
+				<!-- Main Content -->
+				<div class="container-fluid">
+					@RenderBody()
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+	<!-- JS -->
+	<script src="~/dashboard/vendor/jquery/jquery.min.js"></script>
+	<script src="~/dashboard/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+	<script src="~/dashboard/vendor/jquery-easing/jquery.easing.min.js"></script>
+	<script src="~/dashboard/js/sb-admin-2.min.js"></script>
+
+	<!-- Charts -->
+	<script src="~/dashboard/vendor/chart.js/Chart.min.js"></script>
+
+	@RenderSection("Scripts", required: false)
+
+</body>
+</html>

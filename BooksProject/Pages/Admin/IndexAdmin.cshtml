@@ -1,0 +1,84 @@
+﻿@page
+@using Microsoft.AspNetCore.Authorization
+@using System.Security.Claims
+@model IndexAdminModel
+@inject IAuthorizationService authorizationService;
+@{
+    Layout = "/Pages/Admin/_LayoutaAdmin.cshtml";
+    var result = authorizationService.AuthorizeAsync(User, "Admin");
+}
+
+<div class="container-fluid">
+
+    <!-- عنوان الصفحة -->
+    <h1 class="h3 mb-4 text-gray-800">لوحة التحكم</h1>
+
+    <div class="row">
+
+        <!-- عدد الكتب -->
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2">
+                <div class="card-body text-center">
+                    <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                        المنشورات
+                    </div>
+                    <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.PostCount</div>
+                </div>
+            </div>
+        </div>
+        @{
+            if(result.Result.Succeeded)
+            {
+                <!-- المستخدمين -->
+                <div class="col-xl-3 col-md-6 mb-4">
+                    <div class="card border-left-success shadow h-100 py-2">
+                        <div class="card-body text-center">
+                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                                المستخدمين
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.UserCount</div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    
+
+        <!-- الأصناف -->
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-info shadow h-100 py-2">
+                <div class="card-body text-center">
+                    <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                        الأصناف
+                    </div>
+                    <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.CategoryCount</div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+@section Scripts {
+    <script>
+        var ctx = document.getElementById('myChart');
+
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['يناير', 'فبراير', 'مارس', 'أبريل'],
+                datasets: [{
+                    label: 'عدد الكتب',
+                    data: [10, 20, 15, 30],
+                    borderWidth: 2,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false
+            }
+        });
+    </script>
+}

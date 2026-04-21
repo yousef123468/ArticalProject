@@ -1,0 +1,112 @@
+﻿@page
+@model BooksProject.Pages.AuthorsModel
+@{
+}
+
+<div class="container py-5">
+
+    <!-- Search Form -->
+    <div class="row mb-4 justify-content-center">
+
+        <div class="col-md-8">
+
+            <form method="get" class="row g-2">
+
+                <!-- Search Input -->
+                <div class="col-md-8">
+                    <input type="text"
+                           name="search"
+                           class="form-control"
+                           placeholder="ابحث عن ناشر..." />
+                </div>
+
+                <!-- Hidden State -->
+                <input type="hidden" name="LoadeState" value="Search" />
+
+                <!-- Search Button -->
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-success w-100">
+                        بحث
+                    </button>
+                </div>
+
+                <!-- Reset -->
+                <div class="col-md-2">
+                    <a asp-page="/Authors" class="btn btn-outline-secondary w-100">
+                        الكل
+                    </a>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Header -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">📚 الناشرون</h2>
+        <p class="text-muted">كل الناشرين المتاحين في النظام</p>
+    </div>
+
+    <!-- Authors -->
+    <div class="row g-4">
+
+        @foreach (var author in Model.AuthorsList)
+        {
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card shadow border-0 h-100 text-center p-3">
+
+                    <img src="/Images/@author.ProfileImageUrl"
+                         class="rounded-circle mx-auto mb-3"
+                         style="width:120px; height:120px; object-fit:cover;">
+
+                    <h5 class="fw-bold">
+                        @author.FullName
+                    </h5>
+
+                    <p class="text-muted mb-1">
+                        @author.UserName
+                    </p>
+
+                    <a asp-page="/Details"
+                       asp-route-id="@author.id"
+                       class="btn btn-primary btn-sm mt-2">
+                        التفاصيل
+                    </a>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+    <div class="text-center mt-4">
+
+        <!-- Previous -->
+        @if (Request.Query["id"].ToString() != "" && Request.Query["id"].ToString() != "0")
+        {
+            <a asp-page="/Authors"
+               asp-route-id="@(int.Parse(Request.Query["id"]) - 1)"
+               class="btn btn-secondary">
+                السابق
+            </a>
+        }
+
+        <!-- Next -->
+        <a asp-page="/Authors"
+           asp-route-id="@(Model.AuthorsList.LastOrDefault()?.id ?? 0)"
+           class="btn btn-primary">
+            التالي
+        </a>
+
+    </div>
+    <!-- Back -->
+    <div class="text-center mt-4">
+        <a href="/Index" class="btn btn-secondary">
+            رجوع
+        </a>
+    </div>
+
+</div>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BooksProject.Core/BooksProject.Core.csproj" />
+  <Project Path="BooksProject.Data/BooksProject.Data.csproj" />
+  <Project Path="BooksProject/BooksProject.csproj" />
+</Solution>
